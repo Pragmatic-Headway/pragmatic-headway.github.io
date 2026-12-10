@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Logo da Pragmatic Headway">
+  <!-- A linha reta até o objetivo: o caminho mais curto, no traço e ponto do Senda. -->
+  <rect width="120" height="120" rx="24" fill="#2F4A43"/>
+  <path d="M28,92 L80,40" stroke="#F6F4EE" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="88" cy="32" r="13" fill="#E8B04A"/>
+</svg>
