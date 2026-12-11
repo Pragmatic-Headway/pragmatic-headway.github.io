@@ -7,6 +7,10 @@
   <meta name="description" content="O Senda não coleta, não envia e não compartilha nenhum dado. Tudo fica só no seu celular.">
   <link rel="icon" href="../imagens/icone.png">
   <link rel="stylesheet" href="../../recursos/estilo.css">
+  <script>
+    // Veio pela plaqueta da página inicial? Então a pasta sobe da gaveta. Entre as abas, nada.
+    try { if (sessionStorage.getItem('abrir-gaveta')) { sessionStorage.removeItem('abrir-gaveta'); document.documentElement.classList.add('abrindo-gaveta'); } } catch (_) {}
+  </script>
 </head>
 <body class="gaveta">
   <header class="topo">

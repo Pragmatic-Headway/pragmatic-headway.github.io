@@ -7,6 +7,10 @@
   <meta name="description" content="Ferramentas visuais para famílias de crianças autistas, cada uma com um roteiro passo a passo. Gratuito, sem anúncios e sem coleta de dados.">
   <link rel="icon" href="imagens/icone.png">
   <link rel="stylesheet" href="../recursos/estilo.css">
+  <script>
+    // Veio pela plaqueta da página inicial? Então a pasta sobe da gaveta. Entre as abas, nada.
+    try { if (sessionStorage.getItem('abrir-gaveta')) { sessionStorage.removeItem('abrir-gaveta'); document.documentElement.classList.add('abrindo-gaveta'); } } catch (_) {}
+  </script>
 </head>
 <body class="gaveta">
   <header class="topo">

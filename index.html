@@ -63,6 +63,7 @@
         if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
         e.preventDefault();
         a.classList.add('abrindo');
+        try { sessionStorage.setItem('abrir-gaveta', '1'); } catch (_) {}
         setTimeout(function () { location.href = a.href; }, 420);
       });
     });
