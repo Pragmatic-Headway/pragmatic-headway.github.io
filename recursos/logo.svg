@@ -1,3 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Logo da Pragmatic Headway">
-  <!-- "ph" com o cursor de terminal: direto ao ponto. Letras: JetBrains Mono ExtraBold, em contorno. -->
-  <rect width="400" height="400" rx="56" fill="#1C1C1E"/><path fill="#F4F4F1" d="M60.5 280.4V141.8H88.1V160.8Q91.5 150.9 98.9 145.4Q106.3 139.8 116.8 139.8Q126.8 139.8 134.4 145.1Q142.1 150.3 146.3 159.4Q150.6 168.5 150.6 180.7V207.3Q150.6 219.3 146.3 228.5Q142.1 237.7 134.4 242.9Q126.8 248.2 116.8 248.2Q106.5 248.2 99.1 242.7Q91.7 237.3 88.3 227.6L89 251.9V280.4ZM105.8 223.4Q113.5 223.4 117.8 219Q122.1 214.5 122.1 206.3V181.7Q122.1 173.3 117.8 168.9Q113.5 164.6 105.8 164.6Q97.6 164.6 93.3 169.2Q89 173.9 89 182.6V205.4Q89 214.1 93.3 218.8Q97.6 223.4 105.8 223.4Z M174.5 246.2V107.6H203V141.8L202.1 160.6Q204.6 151.1 212.1 145.5Q219.6 139.8 230.2 139.8Q245.4 139.8 254.6 150.5Q263.8 161.1 263.8 178.8V246.2H235.3V181.7Q235.3 173.5 231.1 169Q226.8 164.6 219.2 164.6Q211.6 164.6 207.3 169Q203 173.5 203 181.7V246.2Z"/><rect x="287.4" y="107.6" width="64.6" height="138.7" fill="#2B59FF"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Logo da Pragmatic Headway">
+  <!-- O carimbo do escritório: PH em letra de máquina de escrever, levemente torto, e embaixo a
+       linha reta com o ponto (direto ao objetivo). Tudo em traço, sem depender de fonte. -->
+  <rect width="120" height="120" rx="22" fill="#E9DFC8"/>
+  <g transform="rotate(-8 60 60)" fill="none" stroke="#A8362A" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="60" cy="60" r="47" stroke-width="5"/>
+    <circle cx="60" cy="60" r="39.5" stroke-width="1.8"/>
+    <g stroke-width="5">
+      <path d="M38,34 V70 M31,70 H45 M31,34 H51 A10.5,10.5 0 0 1 51,55 H38"/>
+      <path d="M67,34 V70 M87,34 V70 M67,52 H87 M62,34 H72 M82,34 H92 M62,70 H72 M82,70 H92"/>
+      <path d="M38,83 H74"/>
+    </g>
+    <circle cx="84" cy="83" r="4.5" fill="#A8362A" stroke="none"/>
+  </g>
+</svg>

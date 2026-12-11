@@ -1,16 +1,23 @@
 /* Pragmatic Headway: estilo único para todas as páginas.
-   Moldura da empresa (cabeçalho, rodapé e página inicial): grafite, papel e azul, em JetBrains Mono.
+   Moldura da empresa (cabeçalho, rodapé e página inicial): escritório antigo, com aço de arquivo,
+   papel de ofício, kraft, tinta e carimbo; títulos em Special Elite e texto em Courier Prime.
    Conteúdo das páginas do Senda: cores e fonte do Senda. */
 
 @font-face {
-  font-family: "JetBrains Mono";
-  src: url("fontes/jetbrains-mono-regular.woff2") format("woff2");
+  font-family: "Special Elite";
+  src: url("fontes/special-elite-regular.ttf") format("truetype");
   font-weight: 400;
   font-display: swap;
 }
 @font-face {
-  font-family: "JetBrains Mono";
-  src: url("fontes/jetbrains-mono-bold.woff2") format("woff2");
+  font-family: "Courier Prime";
+  src: url("fontes/courier-prime-regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Courier Prime";
+  src: url("fontes/courier-prime-bold.ttf") format("truetype");
   font-weight: 700;
   font-display: swap;
 }
@@ -38,13 +45,17 @@
   --texto-2: #5B6B66;
   --branco: #FFFFFF;
   --largura: 46rem;
-  /* Empresa */
-  --grafite: #1C1C1E;
-  --papel: #F4F4F1;
-  --azul: #2B59FF;
-  --cinza: #8A8A8E;
-  --linha: #E2E2DD;
-  --mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+  /* Empresa: escritório antigo */
+  --aco: #5E6B58;
+  --aco-escuro: #3F4A3B;
+  --metal: #B9BDB0;
+  --papel: #E9DFC8;
+  --papel-claro: #F3ECDC;
+  --kraft: #C8A97E;
+  --tinta: #26231F;
+  --carimbo: #A8362A;
+  --maquina: "Special Elite", "Courier Prime", "Courier New", monospace;
+  --datilo: "Courier Prime", "Courier New", monospace;
 }
 
 * { box-sizing: border-box; }
@@ -67,17 +78,14 @@ a:focus-visible { outline: 3px solid var(--mel); outline-offset: 3px; border-rad
 .conteiner { max-width: var(--largura); margin: 0 auto; padding: 0 1.25rem; }
 
 /* Cabeçalho (empresa) */
-.topo { border-bottom: 1px solid var(--linha); background: var(--papel); }
+.topo { border-bottom: 2px dashed var(--kraft); background: var(--papel); }
 .topo .conteiner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 4rem; }
-.marca { display: inline-flex; align-items: center; gap: 0.6rem; font-family: var(--mono); font-weight: 700; font-size: 1rem; color: var(--grafite); text-decoration: none; }
-.marca .logo { width: 2rem; height: 2rem; }
-.topo nav { display: flex; gap: 1.25rem; font-size: 1rem; }
-.topo nav a { text-decoration: none; color: #5E5E62; }
-.topo nav a:hover, .topo nav a[aria-current="page"] { color: var(--grafite); }
-.topo a:focus-visible, .rodape a:focus-visible { outline-color: var(--azul); }
-
-/* Cursor de terminal da marca */
-.cursor { display: inline-block; width: 0.55em; height: 0.72em; background: var(--azul); margin-left: 0.12em; vertical-align: baseline; }
+.marca { display: inline-flex; align-items: center; gap: 0.6rem; font-family: var(--maquina); font-weight: 400; font-size: 1.15rem; color: var(--tinta); text-decoration: none; }
+.marca .logo { width: 2.25rem; height: 2.25rem; }
+.topo nav { display: flex; gap: 1.25rem; font-size: 1rem; font-family: var(--datilo); }
+.topo nav a { text-decoration: none; color: #5A5148; }
+.topo nav a:hover, .topo nav a[aria-current="page"] { color: var(--tinta); text-decoration: underline; }
+.topo a:focus-visible, .rodape a:focus-visible { outline-color: var(--carimbo); }
 
 /* Faixa de abertura */
 .abertura { background: var(--mata); color: var(--areia); padding: 3.5rem 0 3rem; }
@@ -127,23 +135,49 @@ a.cartao:hover { box-shadow: 0 0 0 2px var(--musgo-escuro); }
 }
 
 /* Rodapé (empresa) */
-.rodape { border-top: 1px solid var(--linha); background: var(--papel); padding: 1.5rem 0 2.5rem; font-size: 1rem; color: var(--texto-2); }
+.rodape { border-top: 2px dashed var(--kraft); background: var(--papel); padding: 1.5rem 0 2.5rem; font-size: 1rem; font-family: var(--datilo); color: #5A5148; }
 .rodape .conteiner { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; justify-content: space-between; }
-.rodape a { color: var(--texto-2); }
+.rodape a { color: #5A5148; }
 
 /* Página inicial da empresa */
-body.empresa { background: var(--papel); color: var(--grafite); }
-.empresa main a { color: var(--azul); }
-.empresa main a:focus-visible { outline-color: var(--azul); }
-.empresa .abertura { background: var(--grafite); color: var(--papel); }
-.empresa .abertura .comando { margin: 0 0 0.5rem; font-family: var(--mono); font-size: 1rem; color: var(--cinza); }
-.empresa .abertura h1 { font-family: var(--mono); font-size: clamp(1.9rem, 6.5vw, 3rem); letter-spacing: -0.01em; }
-.empresa .abertura p.frase { color: var(--papel); font-family: var(--mono); font-size: 1.15rem; }
-.empresa main h2 { color: var(--grafite); font-family: var(--mono); font-size: 1.2rem; }
-.empresa main h2::before { content: "# "; color: var(--azul); }
-.empresa .cartao { box-shadow: 0 0 0 1px var(--linha); }
-.empresa a.cartao:hover { box-shadow: 0 0 0 2px var(--azul); }
-.empresa .cartao strong { color: var(--grafite); }
+body.empresa { background: var(--papel); color: var(--tinta); font-family: var(--datilo); }
+.empresa main a { color: var(--carimbo); }
+.empresa main a:focus-visible { outline-color: var(--carimbo); }
+.empresa .abertura { position: relative; background: var(--aco); color: var(--papel); overflow: hidden; }
+.empresa .abertura h1 { font-family: var(--maquina); font-weight: 400; font-size: clamp(2rem, 7vw, 3.1rem); letter-spacing: 0.01em; }
+.empresa .abertura p.frase { color: var(--papel); font-family: var(--datilo); font-size: 1.2rem; }
+/* O cursor da máquina, piscando depois da frase. */
+.cursor { display: inline-block; width: 0.5em; height: 1em; background: var(--papel); margin-left: 0.15em; vertical-align: -0.15em; animation: piscar 1.1s steps(1) infinite; }
+@keyframes piscar { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+@media (max-width: 40rem) { .empresa .abertura .carimbo { display: none; } }
+/* O carimbo na faixa, só enfeite. */
+.empresa .abertura .carimbo {
+  position: absolute; right: 1.25rem; top: 1.5rem; transform: rotate(-8deg);
+  border: 3px solid var(--papel); border-radius: 4px; padding: 0.25rem 0.7rem;
+  font-family: var(--maquina); font-size: 0.95rem; letter-spacing: 0.06em; color: var(--papel); opacity: 0.8;
+}
+.empresa main h2 { color: var(--tinta); font-family: var(--maquina); font-weight: 400; font-size: 1.45rem; }
+
+/* Lista de apps: plaquetas de gaveta de arquivo, com a etiqueta datilografada. */
+.gavetas { display: grid; gap: 1rem; }
+.plaqueta {
+  display: block; position: relative; background: var(--aco); border-radius: 10px; padding: 1rem 1.25rem 1.6rem;
+  text-decoration: none; color: var(--tinta); box-shadow: inset 0 0 0 2px var(--aco-escuro);
+}
+.plaqueta::after {
+  content: ""; position: absolute; left: 50%; bottom: 0.55rem; width: 4.5rem; height: 0.45rem;
+  transform: translateX(-50%); border-radius: 999px; background: var(--aco-escuro);
+}
+.plaqueta .etiqueta {
+  display: flex; gap: 1rem; align-items: center; background: var(--papel-claro);
+  border: 5px solid var(--metal); border-radius: 4px; padding: 0.75rem 1rem;
+}
+.plaqueta img { width: 3.5rem; height: 3.5rem; border-radius: 22%; flex: none; }
+.plaqueta strong { display: block; font-family: var(--maquina); font-weight: 400; font-size: 1.3rem; letter-spacing: 0.03em; text-transform: uppercase; }
+.plaqueta span { font-size: 1rem; line-height: 1.45; color: #4A433B; }
+a.plaqueta:hover { background: #687562; }
+a.plaqueta:focus-visible { outline: 3px solid var(--carimbo); outline-offset: 3px; }
 
 @media (max-width: 30rem) {
   body { font-size: 1.0625rem; }
