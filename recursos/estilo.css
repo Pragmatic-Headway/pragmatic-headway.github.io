@@ -186,25 +186,25 @@ a.plaqueta:focus-visible { outline: 3px solid var(--carimbo); outline-offset: 3p
 /* Páginas do app: a gaveta aberta. A frente de aço com a plaqueta, as paredes da gaveta e, dentro,
    a pasta do app. O que está na pasta mantém as cores e a letra do app. */
 body.gaveta { background: var(--papel); }
-.gaveta-aberta { max-width: 52rem; margin: 1.75rem auto 3rem; padding: 0 0.75rem; }
+.gaveta-aberta { max-width: var(--largura); margin: 1.75rem auto 3rem; padding: 0 1.25rem; }
 .gaveta-aberta .frente {
   position: relative; z-index: 2;
-  background: var(--aco); border-radius: 10px; padding: 0.9rem 1.25rem 1.5rem;
+  background: var(--aco); border-radius: 10px; padding: 1rem 1.25rem 1.6rem;
   box-shadow: inset 0 0 0 2px var(--aco-escuro), 0 0.6rem 0.9rem -0.5rem rgba(38, 35, 31, 0.5);
 }
 .gaveta-aberta .frente::after {
   content: ""; position: absolute; left: 50%; bottom: 0.5rem; width: 4.5rem; height: 0.45rem;
   transform: translateX(-50%); border-radius: 999px; background: var(--aco-escuro);
 }
+/* A mesma etiqueta da plaqueta na página inicial: a gaveta que foi puxada. */
 .gaveta-aberta .frente .etiqueta {
-  display: flex; gap: 0.75rem; align-items: center; max-width: 22rem; margin: 0 auto;
-  background: var(--papel-claro); border: 5px solid var(--metal); border-radius: 4px; padding: 0.4rem 0.9rem;
+  display: flex; gap: 1rem; align-items: center; background: var(--papel-claro);
+  border: 5px solid var(--metal); border-radius: 4px; padding: 0.75rem 1rem;
   color: var(--tinta); text-decoration: none;
 }
-.gaveta-aberta .frente img { width: 2.25rem; height: 2.25rem; border-radius: 22%; }
-.gaveta-aberta .frente strong { font-family: var(--maquina); font-weight: 400; font-size: 1.15rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--carimbo); }
-.gaveta-aberta .frente strong { display: block; line-height: 1.2; }
-.gaveta-aberta .frente span { display: block; font-family: var(--datilo); font-size: 0.9rem; line-height: 1.3; color: #4A433B; }
+.gaveta-aberta .frente img { width: 3.5rem; height: 3.5rem; border-radius: 22%; flex: none; }
+.gaveta-aberta .frente strong { display: block; font-family: var(--maquina); font-weight: 400; font-size: 1.3rem; letter-spacing: 0.03em; text-transform: uppercase; color: var(--carimbo); }
+.gaveta-aberta .frente span { font-family: var(--datilo); font-size: 1rem; line-height: 1.45; color: #4A433B; }
 /* O fundo da gaveta: paredes de aço dos lados, a pasta kraft lá dentro. */
 .gaveta-aberta .interior {
   margin: -0.4rem 0.6rem 0; padding: 1.6rem 0.9rem 0.9rem;
