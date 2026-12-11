@@ -55,5 +55,21 @@
       <a href="senda/privacidade/">Privacidade do Senda</a>
     </div>
   </footer>
+  <script>
+    // Abrir a gaveta: a plaqueta sai para a frente e só então a página do app abre.
+    document.querySelectorAll('a.plaqueta').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        if (e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0) return;
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        e.preventDefault();
+        a.classList.add('abrindo');
+        setTimeout(function () { location.href = a.href; }, 420);
+      });
+    });
+    // Ao voltar pelo botão do navegador, a plaqueta volta para o lugar.
+    window.addEventListener('pageshow', function () {
+      document.querySelectorAll('a.plaqueta.abrindo').forEach(function (a) { a.classList.remove('abrindo'); });
+    });
+  </script>
 </body>
 </html>
