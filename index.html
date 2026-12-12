@@ -17,7 +17,7 @@
 
   <section class="abertura">
     <div class="conteiner">
-      <span class="carimbo" aria-hidden="true">ARQUIVO Nº 001</span>
+      <span class="carimbo" aria-hidden="true">ARQUIVO Nº <span id="anos">012</span></span>
       <h1>Pragmatic Headway</h1>
       <p class="frase">Objetividade Tecnológica.<span class="cursor" aria-hidden="true"></span></p>
     </div>
@@ -51,6 +51,8 @@
     </div>
   </footer>
   <script>
+    // O número do arquivo é a idade da empresa: anos desde 2014, com três dígitos.
+    document.getElementById('anos').textContent = String(new Date().getFullYear() - 2014).padStart(3, '0');
     // Abrir a gaveta: a plaqueta sai para a frente e só então a página do app abre.
     document.querySelectorAll('a.plaqueta').forEach(function (a) {
       a.addEventListener('click', function (e) {
